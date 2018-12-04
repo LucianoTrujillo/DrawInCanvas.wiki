@@ -1,6 +1,6 @@
 Welcome to the DrawInCanvas wiki!
 
-### How to use1
+### How to use
 1. Clone o download ZIP
 2. Open index.html
 3. Move with arrow keys
